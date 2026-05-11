@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url("https://static.vecteezy.com/system/resources/thumbnails/021/067/182/small_2x/cybersecurity-and-privacy-concepts-to-protect-data-lock-icon-and-internet-network-security-technology-businesswoman-protecting-personal-data-on-laptop-computer-with-virtual-screen-interfaces-photo.jpg");
+            background-size: cover;
+            min-height: 90vh;
+        }
+        .parent-container{
+            background-color: aliceblue;
+            width: 25%;
+            border-radius: 10px;
+            margin: 10% auto;
+            text-align: center;
+            padding: 5px 20px 30px 20px;
+            font-family: sans-serif;
+        } 
+        .formfield{
+            margin: 5% 0px;
+        }
+        .formfield input{
+            padding: 10px;
+            width: 80%;
+            text-align: center;
+        }
+        .formcheckbox .login-link{
+            font-size: 0.8rem;  
+            text-align: right;
+            width: 85%;
+            margin: auto;
+            font-weight: bold;
+        }
+        .btn-grad {
+            background-image: linear-gradient(to right, #2b5876 0%, #4e4376 51%, #2b5876 100%);
+            margin: 10px auto;
+            padding: 10px 45px;
+            text-align: center;
+            width: 80%;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;
+            box-shadow: 0 0 20px #eee;
+            border-radius: 10px;
+            display: block;
+            outline: none;
+            border: none;
+        }
+
+        .btn-grad:hover {
+            background-position: right center;
+            color: #fff;
+            text-decoration: none;
+        }
+        .login-link{
+            text-align: center;
+            margin-top: 20%;
+        }
+        .parent-container a{
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <form class="parent-container">
+        <h3>CREATE ACCOUNT</h3>
+        <div class="formfield">
+            <input type="text" placeholder="Enter your name"/>
+        </div>
+        <div class="formfield">
+            <input type="email" placeholder="Enter your email"/>
+        </div>
+        <div class="formfield">
+            <input type="password" placeholder="password"/>
+        </div>
+        <div class="formfield">
+            <input type="password" placeholder="repeat your password"/>
+        </div>
+        <div class="formcheckbox">
+            <input type="checkbox" id="agree"/>
+            <label for="agree">i agree all statement in
+            <a href="">terms of service</a>
+            </label>
+        </div>
+        <div>
+            <button class="btn-grad">singup</button>
+        </div>
+        <div class="formfield longin-link">
+            have already an account?
+            <a href="">Login here</a>
+        </div>
+    </form>
+</body>
+</html>
